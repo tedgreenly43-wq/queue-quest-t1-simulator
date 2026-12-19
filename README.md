@@ -20,6 +20,14 @@ You play the Tier 1 technician. Queue Quest plays the client — with a personal
 
 > Honesty rule that runs through everything: no invented cases, no target shown as a result before it is hit, early low scores stay visible. The climb is the story.
 
+## Why this exists
+
+Queue Quest started as a way to help a friend learn Tier 1 troubleshooting with real hands-on scenarios. At first that meant pitching him situations verbally and giving feedback on his answers — but that fell short of truly preparing him for his first T1 role. He needed a customer in his ear whose mood shifts depending on how long he's taking, how he's handling the case, and how he responds. He needed to learn to build a ticket, capture the relevant data, and engage his resources while staying calm, cool, and collected. That led to this project: a simulator that puts you right in the T1 hot seat and pushes you to your limits — testing your understanding of the issue, your customer interactions, your ability to control the call, weed out the noise from what's real, and handle an outage, among other things.
+
+The grading factors and every stress factor in the simulator are based on real-world experience. I worked as a T1, then a T2, and eventually managed my own team of T1s and T2s at the MSP mindSHIFT Technologies. As a manager I was asked to rewrite the SOP for the center's T1 and T2 daily operations, then given a new team to test it as a proof of concept — it was a success, and it's still the support center's SOP to this day. Queue Quest is built on that SOP and on my personal experience working with clients as a T1 and T2. Every stress factor, customer reaction, scenario, and ticket-handling expectation comes from real MSP work — everything in this simulator is something I have either experienced myself or watched someone else experience.
+
+The goal is simple: prepare a brand-new T1 for their first day in a support center, before they answer that first call — so they walk in with confidence in handling customers, troubleshooting issues, surviving an outage, and building tickets with detailed, relevant notes.
+
 ## Who it's for
 
 - Aspiring Tier 1 / help-desk and SOC analysts building job-ready habits
