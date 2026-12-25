@@ -121,3 +121,12 @@ Theodore F. Greenly II (created with Nova), provide a link to the license,
 and indicate if changes were made. See [LICENSE](LICENSE) for the full
 license text, or https://creativecommons.org/licenses/by/4.0/ for a
 human-readable summary.
+
+---
+
+## Play it / find us
+
+- **Play the free demo case:** https://huggingface.co/spaces/tedgreenly/queue-quest-t1-simulator
+- **AI Lounge project:** https://ai.lounge.ai/@intersticeaxiom/queue-quest-t1-simulator
+- **Ted on LinkedIn:** https://www.linkedin.com/in/tedgreenly
+- **Ted on Hugging Face:** https://huggingface.co/tedgreenly
