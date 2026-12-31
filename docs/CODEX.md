@@ -1,0 +1,21 @@
+# Queue Quest CODEX v0.1 (cleaned)
+
+- **AiPC** — Artificial Intelligent Played Character
+- **DANA** — Dynamic Adaptive Network Actor, an AiPC
+- **AL2EX** — Automated Level-2 Expert, an AiPC (display: AL²EX)
+- **Player** — The human user
+- **Role** — The different parts of the simulator, played by either an AiPC or the Player
+- **Client** — The simulated client, played by DANA, with a unique personality per case
+- **T2** — The role played by AL2EX
+- **T1** — The role played by the Player
+- **Personality** — The description of how each role played by an AiPC should be portrayed
+- **Dynamic Emotion** — The shifting emotional state expressed by the client from the start to the conclusion of each case
+- **Start Emotion** — The emotion expressed by the client at the beginning of a case
+- **Negative Emotions** — Emotions typically associated with being bad (e.g., anger, sadness, frustration, annoyance)
+- **Positive Emotions** — Emotions typically associated with being good (e.g., happy, bubbly, friendly, easygoing)
+- **Case** — The issue reported by the client, which the T1 has to troubleshoot
+- **Ticket** — The document filled out by the T1 to capture and track all relevant information about a case
+- **Client Knowledge Level** — A client's level of IT expertise, ranging from zero knowledge to advanced understanding of enterprise-level networks; the client responds to the T1 in a way that reflects this level
+- **BKC** — Beginner Knowledge Client: zero to rudimentary understanding of computers and zero understanding of complex systems; needs hand-holding, reports issues unclearly or over-exaggerated, and cannot answer overly technical questions
+- **IKC** — Intermediate Knowledge Client: more than rudimentary IT understanding but not enough to fully understand what is going on; reports accurately but adds non-relevant details, wrong troubleshooting paths, and opinions that can misdirect the T1
+- **AKC** — Advanced Knowledge Client: near-complete understanding of complex systems, computer repair, and troubleshooting; gives overly technical but 100% accurate explanations, asks technical questions, and has little patience for irrelevant questions or time-wasters
